@@ -1,0 +1,29 @@
+# Dependencias
+node_modules/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Respaldos y temporales
+*.bak
+*.tmp
+*.log
+*~
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# Variables de entorno
+.env
+.env.local
+.env.production
+
+# Archivos de build (si en el futuro usas bundlers)
+dist/
+build/
